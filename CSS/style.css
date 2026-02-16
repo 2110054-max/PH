@@ -1,0 +1,59 @@
+.chill {
+      border: 20px solid burlywood;
+      border-left: 50px solid ;
+      margin-top: 20px; /*align outer ,serial: trlb*/
+      padding: 20px 50px 20px 20px;/*align inner ,serial: trlb*/
+      display: none;
+      visibility: hidden;
+    }
+
+    .header{
+
+        background-color: blueviolet;
+        background-image: url('image/Screenshot\ 2025-02-23\ 212626.png');
+        background-repeat: repeat-x;
+        height: 500px;
+        background-position:center ;
+    }
+
+
+
+ /*universal selector*/*{
+      margin-bottom: auto;
+      background-color:aquamarine;
+    }
+
+    /*element selector*/
+    li {
+      color: aquamarine;
+      background-color: whitesmoke;
+      width: 25%;
+    }
+
+    /*attribute selector*/
+    input[type="email"]{
+        color: chocolate;}
+     /*id selector,,,id unique for tags , but class is not unique*/
+    #sp {
+      color: bisque;
+      background-color: aquamarine;
+      font-size: xx-large;
+      border: solid;
+      box-shadow: 40px;
+    }
+
+   /* class selector*/
+    .chill {
+      border: 20px solid burlywood;
+      border-left: 50px solid ;
+      margin-top: 20px; /*align outer ,serial: trlb*/
+      padding: 20px 50px 20px 20px;/*align inner ,serial: trlb*/
+    }
+
+    /*grouping*/
+    .bd , .ruet {
+      color: blueviolet;
+      background-color: aqua;
+      font-weight: 400;
+      font-style: italic; 
+    }
